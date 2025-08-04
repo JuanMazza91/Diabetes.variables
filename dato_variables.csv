@@ -1,0 +1,23 @@
+Nombre;Rol;Tipo;Descripcion
+Diabetes_binary;Objetivo;INT;0 = sin diabetes 1 = prediabetes o diabetes
+HighBP;Característica;BINARIO;0 = sin presión arterial alta 1 = presión arterial alta
+HighChol;Característica;BINARIO;0 = sin colesterol alto 1 = colesterol alto
+CholCheck;Característica;BINARIO;0 = no se hará control de colesterol en 5 años 1 = sí se hará control de colesterol en 5 años
+BMI;Característica;INT;Índice de masa corporal
+Smoker;Característica;BINARIO;¿Has fumado al menos 100 cigarrillos en tu vida? [Nota: 5 paquetes = 100 cigarrillos] 0 = no 1 = sí
+Stroke;Característica;BINARIO;¿Alguna vez te han dicho que tuviste un derrame cerebral? 0 = no 1 = sí
+HeartDiseaseorAttack;Característica;BINARIO;enfermedad cardíaca coronaria (EC) o infarto de miocardio (IM) 0 = no 1 = sí
+PhysActivity;Característica;BINARIO;actividad física en los últimos 30 días, sin incluir el trabajo 0 = no 1 = sí
+Fruits;Característica;BINARIO;Consumir fruta 1 o más veces al día 0 = no 1 = sí
+Veggies;Característica;BINARIO;Consumir verduras 1 o más veces al día 0 = no 1 = sí
+HvyAlcoholConsump;Característica;BINARIO;Bebedores empedernidos (hombres adultos que beben más de 14 bebidas por semana y mujeres adultas que beben más de 7 bebidas por semana) 0 = no 1 = sí
+AnyHealthcare;Característica;BINARIO;Tiene algún tipo de cobertura de atención médica, incluido seguro médico, planes prepagos como HMO, etc. 0 = no 1 = sí
+NoDocbcCost;Característica;BINARIO;¿Hubo alguna vez en los últimos 12 meses en que necesitó ver a un médico pero no pudo debido al costo? 0 = no 1 = sí
+GenHlth;Característica;INT;¿Diría usted que en general su salud es: escala 1-5 1 = excelente 2 = muy buena 3 = buena 4 = regular 5 = mala?
+MentHlth;Característica;INT;Ahora, pensando en su salud mental, que incluye estrés, depresión y problemas emocionales, ¿cuántos días durante los últimos 30 días su salud mental no fue buena? Escala 1-30 días
+PhysHlth;Característica;INT;Ahora, pensando en su salud física, que incluye enfermedades y lesiones, ¿cuántos días durante los últimos 30 días no fue buena su salud física? Escala 1-30 días
+DiffWalk;Característica;BINARIO;¿Tiene dificultad grave para caminar o subir escaleras? 0 = no 1 = sí
+Sex;Característica;BINARIO;0 = mujer 1 = hombre
+Age;Característica;INT;Categoría de edad de 13 niveles (_AGEG5YR ver libro de códigos)
+Education;Característica;INT;Escala 1-6 1 = Nunca asistió a la escuela o solo al jardín de infantes 2 = Grados 1 a 8 (primaria) 3 = Grados 9 a 11 (parte de secundaria) 4 = Grado 12 o GED (graduado de secundaria) 5 = Universidad de 1 a 3 años (parte de universidad o escuela técnica) 6 = Universidad de 4 años o más (graduado de la universidad)
+Income;Característica;INT;Escala 1-8 1 = menos de $10,000 , 2 = menos de $15,000, 3 = menos de $20,000 , 4 = menos de $ 25,000  , 5 = menos de $35,000 , 6 = menos de $45,000 , 7 = menos de $55,000  8 = $75,000 o más
